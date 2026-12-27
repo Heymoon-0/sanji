@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산지 그대로 | 겨울 농산물 사전예약</title>
+<style>
+  body{margin:0;background:#f7f2e9;color:#2b2320;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.6;word-break:keep-all}
+  main{max-width:720px;margin:0 auto;padding:0 20px 48px}
+  header{margin:0 -20px;padding:40px 20px 28px;text-align:center;background:#2f4a35;color:#fff}
+  header h1{color:#fff;font-size:36px}
+  .lead{margin:0 0 20px;font-size:22px;font-weight:700}
+  .promise{list-style:none;max-width:360px;margin:0 auto;padding:14px 18px;background:#fff;color:#2b2320;border-radius:12px;text-align:left;font-size:18px}
+  .promise li{padding:4px 0}
+  #contact{font-size:19px;font-weight:700}
+  #contact a{color:#fff}
+  h1{margin:0 0 8px;font-size:30px;color:#9e2b25}
+  h2{font-size:20px;margin-top:36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+  .card{background:#fff;border:1px solid #e5ddd0;border-radius:12px;overflow:hidden}
+  .photo{position:relative}
+  .photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+  .photo span{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;border-radius:6px;padding:2px 8px}
+  .body{padding:14px 16px 16px}
+  .body h3{margin:0;font-size:17px}
+  .desc{margin:2px 0;font-size:13px;color:#756b62}
+  .price small{font-size:13px;font-weight:400;color:#756b62}
+  .price{margin:6px 0 12px;font-size:20px;font-weight:700}
+  .steps{background:#fff;border:1px solid #e5ddd0;border-radius:12px;padding:16px 16px 16px 36px}
+  .steps b{margin-right:6px}
+  footer a{color:inherit}
+  button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 18px;cursor:pointer;background:#9e2b25;color:#fff;width:100%}
+  .farm{background:#2f4a35;color:#fff;border-radius:12px;padding:24px;margin-top:40px}
+  .farm h2{margin-top:0}
+  .farm button{background:#fff;color:#2f4a35}
+  #msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#333;color:#fff;padding:12px 18px;border-radius:10px;width:max-content;max-width:85%}
+  footer{font-size:13px;color:#756b62;margin-top:32px}
+  body{font-size:17px}
+  .hero{padding:44px 24px 40px;background:linear-gradient(rgba(20,38,25,.68),rgba(20,38,25,.84)),url("images/pear.jpg") center/cover}
+  .hero h1{margin:0 0 22px}
+  .hero h1 img{display:block;width:100%;max-width:300px;height:auto;margin:0 auto}
+  .badge{display:inline-block;margin:0 0 16px;padding:8px 22px;border-radius:99px;background:#ffd84d;color:#2b2320;font-weight:800;font-size:22px}
+  .lead{font-size:32px;line-height:1.35;margin:0 0 10px}
+  .sub{margin:0 0 24px}
+  .btn{display:block;max-width:360px;margin:0 auto 22px;padding:18px;border-radius:14px;background:#ffd84d;color:#2b2320;font-size:23px;font-weight:800;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+  h2{text-align:center;font-size:24px;margin-top:48px}
+  h2+p,h2+p+p{text-align:center;margin:4px 0;color:#756b62;font-size:15px}
+  .card{border:0;border-radius:16px;box-shadow:0 4px 16px rgba(60,40,20,.1)}
+  .steps{padding:18px 18px 18px 40px}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <h1><img src="logo-white.svg" alt="산지 그대로"></h1>
+    <p class="badge">겨울 사전예약 받습니다</p>
+    <p class="lead">산지에서 바로,<br>더 신선하게 보내드려요</p>
+    <p class="sub">중간 단계를 줄여 가격 부담을 덜겠습니다</p>
+    <a class="btn" href="#products">사전예약하러 가기 ▼</a>
+    <ul class="promise">
+      <li>✔ <b>지금은 돈을 받지 않습니다</b></li>
+      <li>✔ 산지, 가격, 수확 시기를 먼저 알려드립니다</li>
+      <li>✔ 마음에 안 들면 취소하시면 됩니다</li>
+    </ul>
+    <p id="contact" hidden></p>
+  </header>
+
+  <h2>겨울에 집에서 먹을 것 미리 예약하기</h2>
+  <p>아래 상품은 <b>예시</b>입니다. 참여 농가를 모으는 중이며, 상품과 가격이 확정되면 연락드립니다.</p>
+  <p><b>표시된 가격은 예시입니다.</b> 실제 가격과 택배비는 예약하신 뒤 먼저 알려드립니다.</p>
+  <p style="text-align:center;font-size:19px;font-weight:700;color:#2f4a35">선물 포장 없이, 산지에서 바로 담아 보냅니다</p>
+  <div class="grid" id="products">
+    <div class="card">
+      <div class="photo"><img src="images/pear.jpg" alt="배 5kg 예시 사진"><span>예시 사진</span></div>
+      <div class="body"><h3>배 5kg (7~9개)</h3><p class="price">25,000원</p><button data-form="customer">사전예약하기</button></div>
+    </div>
+    <div class="card">
+      <div class="photo"><img src="images/shiitake.jpg" alt="건표고버섯 300g 예시 사진"><span>예시 사진</span></div>
+      <div class="body"><h3>건표고버섯 300g</h3><p class="price">25,000원</p><button data-form="customer">사전예약하기</button></div>
+    </div>
+    <div class="card">
+      <div class="photo"><img src="images/sweetpotato.jpg" alt="고구마 5kg 예시 사진"><span>예시 사진</span></div>
+      <div class="body"><h3>고구마 5kg</h3><p class="price">15,000원</p><button data-form="customer">사전예약하기</button></div>
+    </div>
+  </div>
+
+  <h2>예약하면 이렇게 진행됩니다</h2>
+  <ol class="steps">
+    <li><b>예약</b> 연락처와 원하는 상품을 남깁니다. 돈은 받지 않습니다.</li>
+    <li><b>확인 연락</b> 농가, 산지, 가격, 택배비, 보내는 날을 알려드립니다.</li>
+    <li><b>결정</b> 내용을 보고 살지 말지 정하시면 됩니다.</li>
+  </ol>
+
+  <footer>
+    <p>서비스 준비 중입니다. 예약은 구매 확정이 아니며, 언제든 취소할 수 있습니다. 상품이 준비되지 않으면 그대로 안내드리고 연락처는 삭제합니다.</p>
+    <p>사진은 실제 판매 상품이 아닌 예시입니다. 화면에 맞춰 잘라서 표시합니다.<br>
+    배: <a href="https://commons.wikimedia.org/wiki/File:Korea-Asian_pear-01.jpg">pcamp</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a> ·
+    표고: <a href="https://commons.wikimedia.org/wiki/File:Dried_shiitake_mushrooms_(20240907).jpg">Fumikas Sagisavas</a>, CC0 ·
+    고구마: <a href="https://commons.wikimedia.org/wiki/File:Batata_doce.jpg">Acscosta</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></p>
+    <p><a href="farm.html">농가 사장님이신가요?</a></p>
+  </footer>
+</main>
+<div id="msg" hidden></div>
+
+<script>
+  // Google Forms 링크를 만든 뒤 여기에 붙여넣으세요.
+  const FORMS = {
+    customer: "",
+    farm: ""
+  };
+
+  // 실제 운영자 이름과 전화번호를 넣으면 맨 위에 표시됩니다. 비워 두면 보이지 않습니다.
+  const OWNER = { name: "", phone: "" };
+  if (OWNER.name && OWNER.phone) {
+    const box = document.getElementById("contact");
+    const link = document.createElement("a");
+    link.href = "tel:" + OWNER.phone;
+    link.textContent = OWNER.phone;
+    box.append("문의: " + OWNER.name + " ", link);
+    box.hidden = false;
+  }
+
+  const msg = document.getElementById("msg");
+  document.querySelectorAll("button[data-form]").forEach(button => {
+    button.addEventListener("click", () => {
+      const url = FORMS[button.dataset.form];
+      if (url) {
+        window.open(url, "_blank", "noopener");
+        return;
+      }
+      msg.textContent = "접수 준비 중입니다. 아직 신청이 저장되지 않았습니다.";
+      msg.hidden = false;
+      setTimeout(() => (msg.hidden = true), 3000);
+    });
+  });
+</script>
+<script src="analytics.js"></script>
+</body>
+</html>
