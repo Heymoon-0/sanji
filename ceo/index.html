@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>산지 그대로 | 농가 사장님 안내</title>
+<style>
+  body{margin:0;background:#f7f2e9;color:#2b2320;font-family:-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;line-height:1.6;word-break:keep-all}
+  main{max-width:720px;margin:0 auto;padding:0 20px 48px}
+  header{margin:0 -20px;padding:40px 20px 28px;text-align:center;background:#2f4a35;color:#fff}
+  header h1{color:#fff;font-size:36px}
+  .lead{margin:0 0 20px;font-size:22px;font-weight:700}
+  .promise{list-style:none;max-width:360px;margin:0 auto;padding:14px 18px;background:#fff;color:#2b2320;border-radius:12px;text-align:left;font-size:18px}
+  .promise li{padding:4px 0}
+  #contact{font-size:19px;font-weight:700}
+  #contact a{color:#fff}
+  h1{margin:0 0 8px;font-size:30px;color:#9e2b25}
+  h2{font-size:20px;margin-top:36px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+  .card{background:#fff;border:1px solid #e5ddd0;border-radius:12px;overflow:hidden}
+  .photo{position:relative}
+  .photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+  .photo span{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.65);color:#fff;font-size:12px;border-radius:6px;padding:2px 8px}
+  .body{padding:14px 16px 16px}
+  .body h3{margin:0;font-size:17px}
+  .desc{margin:2px 0;font-size:13px;color:#756b62}
+  .price{margin:6px 0 12px;font-size:20px;font-weight:700}
+  .steps{background:#fff;border:1px solid #e5ddd0;border-radius:12px;padding:16px 16px 16px 36px}
+  .steps b{margin-right:6px}
+  footer a{color:inherit}
+  button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 18px;cursor:pointer;background:#9e2b25;color:#fff;width:100%}
+  .farm{background:#2f4a35;color:#fff;border-radius:12px;padding:24px;margin-top:40px}
+  .farm h2{margin-top:0}
+  .farm button{background:#fff;color:#2f4a35}
+  #msg{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#333;color:#fff;padding:12px 18px;border-radius:10px;width:max-content;max-width:85%}
+  footer{font-size:13px;color:#756b62;margin-top:32px}
+  .steps{list-style:none;padding:0;margin:0;counter-reset:n}
+  .steps li{counter-increment:n;display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #e5ddd0;border-radius:12px;padding:16px;margin:10px 0}
+  .steps li::before{content:counter(n);flex:none;width:40px;height:40px;border-radius:50%;background:#2f4a35;color:#fff;display:grid;place-items:center;font-size:20px;font-weight:800}
+  .steps b{display:block;font-size:19px}
+  .cta{text-align:center;margin-top:36px}
+  .cta button{background:#ffd84d;color:#2b2320;font-size:23px;padding:20px}
+  .cta p{color:#756b62}
+  body{background:#f7f2e9;font-size:17px}
+  .hero{margin:0 -20px;padding:64px 24px 56px;text-align:center;color:#fff;background:linear-gradient(rgba(20,38,25,.68),rgba(20,38,25,.82)),url("../images/pear.jpg") center/cover}
+  .badge{display:inline-block;margin:0 0 18px;padding:6px 20px;border-radius:99px;background:#ffd84d;color:#2b2320;font-weight:800;font-size:18px}
+  .hero h1{margin:0 0 14px;color:#fff;font-size:36px;line-height:1.3}
+  .hero p{margin:0 0 26px;font-size:19px}
+  .btn{display:block;max-width:340px;margin:0 auto;padding:18px;border-radius:14px;background:#ffd84d;color:#2b2320;font-size:22px;font-weight:800;box-shadow:0 6px 18px rgba(0,0,0,.2)}
+  .title{text-align:center;font-size:24px;margin:52px 0 18px}
+  .roles{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+  .role{background:#fff;border-radius:16px;padding:22px 24px;box-shadow:0 4px 16px rgba(60,40,20,.08)}
+  .role h3{margin:0 0 8px;font-size:20px;color:#2f4a35}
+  .role ul{margin:0;padding-left:20px}
+  .role.ours{background:#2f4a35;color:#fff}
+  .role.ours h3{color:#ffd84d}
+  .qa{background:#fff;border-radius:14px;padding:16px 20px;margin:10px 0;box-shadow:0 4px 16px rgba(60,40,20,.06)}
+  .qa b{display:block;color:#9e2b25;margin-bottom:2px}
+  .cta{margin-top:52px;padding:34px 20px;border-radius:18px;background:#2f4a35;color:#fff}
+  .cta h2{margin:0 0 6px;font-size:24px}
+  .steps{background:none;border:0}
+  .cta p{color:#fff}
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img src="../logo-white.svg" alt="산지 그대로" style="display:block;width:100%;max-width:250px;height:auto;margin:0 auto 24px">
+    <p class="badge">겨울 사전예약</p>
+    <h1>농사에만 전념하세요<br>인터넷은 저희가 맡겠습니다</h1>
+    <p>산지 그대로와 함께할 농가를 찾습니다</p>
+    <button class="btn" data-form="farm">입점 문의하기</button>
+    <p id="contact" hidden></p>
+  </section>
+
+  <p style="margin:24px 0 0;padding:18px 14px;border-radius:14px;background:#fff3c4;border:2px dashed #e0b400;text-align:center;font-size:20px;font-weight:800">🎁 '김양준 소개'이시면<br>수수료 할인 들어갑니다</p>
+
+  <h2 class="title">이렇게 나눠서 합니다</h2>
+  <div class="roles">
+    <div class="role"><h3>🌾 사장님이 하실 일</h3><ul><li>사진, 가격, 몇 kg인지 알려주기</li><li>농산물 준비하기</li><li>상자에 담아 보내기</li></ul></div>
+    <div class="role ours"><h3>💻 저희가 하는 일</h3><ul><li>상품 소개 올리기</li><li>예약 받기</li><li>예약 내용 정리해 드리기</li></ul></div>
+  </div>
+
+  <h2 class="title">이렇게 시작해요</h2>
+  <ol class="steps">
+    <li><span><b>연락처 남기기</b>버튼을 누르고 성함과 번호만</span></li>
+    <li><span><b>가격 정해서 알려주기</b>팔 상품, 무게, 가격만 정해 주세요</span></li>
+    <li><span><b>올리는 건 저희가</b>알려주신 대로 올리고 예약을 받습니다</span></li>
+  </ol>
+
+  <h2 class="title">자주 묻는 질문</h2>
+  <div class="qa"><b>인터넷을 잘 몰라도 되나요?</b>네. 사진, 가격, 무게만 알려주시면 됩니다.</div>
+  <div class="qa"><b>비용은 어떻게 되나요?</b>먼저 내시는 돈은 없습니다. 판매가 되었을 때만 가운데에서 수수료를 받습니다.</div>
+  <div class="qa"><b>문의하면 꼭 해야 하나요?</b>아닙니다. 설명을 들어보고 결정하시면 됩니다.</div>
+
+  <section class="cta" style="text-align:center">
+    <h2>올겨울, 함께 해보실래요?</h2>
+    <p>연락처를 남겨 주시면 전화드립니다</p>
+    <button class="btn" data-form="farm">입점 문의하기</button>
+  </section>
+
+  <footer><p>서비스 준비 중입니다. <a href="../goods/index.html">손님용 화면 보기</a><br>
+  배경은 예시 사진입니다: <a href="https://commons.wikimedia.org/wiki/File:Korea-Asian_pear-01.jpg">pcamp</a>, <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a> (잘라서 어둡게 표시)</p></footer>
+</main>
+<div id="msg" hidden></div>
+
+<script>
+  // Google Forms 링크를 만든 뒤 여기에 붙여넣으세요.
+  const FORMS = {
+    customer: "",
+    farm: "https://docs.google.com/forms/d/e/1FAIpQLScAiD-YDRCU9yG1uW93No53kl7vJuiRQvCMkr9jXZkXdBo-VQ/viewform"
+  };
+
+  // 실제 운영자 이름과 전화번호를 넣으면 맨 위에 표시됩니다. 비워 두면 보이지 않습니다.
+  const OWNER = { name: "", phone: "" };
+  if (OWNER.name && OWNER.phone) {
+    const box = document.getElementById("contact");
+    const link = document.createElement("a");
+    link.href = "tel:" + OWNER.phone;
+    link.textContent = OWNER.phone;
+    box.append("문의: " + OWNER.name + " ", link);
+    box.hidden = false;
+  }
+
+  const msg = document.getElementById("msg");
+  document.querySelectorAll("button[data-form]").forEach(button => {
+    button.addEventListener("click", () => {
+      const url = FORMS[button.dataset.form];
+      if (url) {
+        window.open(url, "_blank", "noopener");
+        return;
+      }
+      msg.textContent = "접수 준비 중입니다. 아직 신청이 저장되지 않았습니다.";
+      msg.hidden = false;
+      setTimeout(() => (msg.hidden = true), 3000);
+    });
+  });
+</script>
+<script src="../analytics.js"></script>
+</body>
+</html>
